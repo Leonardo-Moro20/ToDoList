@@ -1,0 +1,122 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family:
+    system-ui,
+    -apple-system,
+    Segoe UI,
+    Roboto,
+    sans-serif;
+  background: #f9fafb;
+  color: #111827;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+section {
+  background: white;
+  padding: 32px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  width: 100%;
+  max-width: 400px;
+}
+
+#mensagem {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+#anotacao {
+  flex: 1;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  font-size: 14px;
+  outline: none;
+}
+
+#anotacao:focus {
+  border-color: #6366f1;
+}
+
+#enviar {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #6366f1;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+#enviar:hover {
+  background: #4f46e5;
+}
+
+#lista {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+#lista li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: #f3f4f6;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.feito {
+  background: #dcfce7;
+  border: 1px solid #22c55e;
+  color: #065f46;
+}
+
+#lista .botaoitem {
+  border: none;
+  background: #e5e7eb;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+#lista .botaoitem:hover {
+  transform: scale(1.1);
+}
+
+.feito .botaoitem {
+  background: #22c55e;
+  color: white;
+}
+
+.botaoExcluir {
+  margin-left: auto;
+  border: none;
+  color: #ad211a;
+  background: #ffffff;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
